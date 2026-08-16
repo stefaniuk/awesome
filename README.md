@@ -55,6 +55,8 @@ A carefully selected list of the awesome resources I came across.
 
 *Development*
 
+ * [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent for natural-language web and mobile tests, with persistent test memory, a CLI, and an MCP server.
+
 *Mac OS X*
 
  * [Seil](https://pqrs.org/osx/karabiner/seil.html.en)
